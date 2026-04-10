@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "website-quality-analyzer"
+version = "0.1.0"
+description = "Paper-replica MLP expert model for predicting website quality (completeness perspective)."
+requires-python = ">=3.10,<3.13"
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

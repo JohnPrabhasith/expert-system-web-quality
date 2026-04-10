@@ -1,0 +1,10 @@
+lxml
+numpy
+pandas
+requests
+beautifulsoup4
+scikit-learn
+matplotlib
+tensorflow
+seaborn
+flask
